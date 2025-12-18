@@ -1,4 +1,7 @@
 # Offline Music Player (Flutter)
+link video demo:
+
+https://drive.google.com/file/d/1dENlmtULVD3k7c1blSlcuutUv-z1yRNv/view?usp=sharing
 
 ## Giới thiệu
 
